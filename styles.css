@@ -1,0 +1,102 @@
+body {
+  /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+  font-family: "DotGothic16", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 400px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgb(255, 252, 252);
+  color: #242425;
+  border-radius: 15px;
+  box-shadow: 3px 3px 10px #abb7c8;
+  gap: 20px;
+
+  /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+a {
+  text-decoration: none;
+  color: #2b2839;
+  transition: color 300ms 0s ease-in-out;
+}
+
+a:hover {
+  color: #63a1f8;
+}
+
+.role h1 {
+  font-weight: bold;
+  font-size: 28px;
+  margin: 5px 0;
+}
+
+.role p {
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.contact p {
+  font-size: 10px;
+  margin: 6px;
+  padding: 0;
+}
+
+.contact {
+  display: flex;
+  align-content: center;
+  padding: 0;
+}
+
+.line {
+  border: 0.3px solid #67666f;
+  margin-right: 13px;
+}
+
+.projects p {
+  font-size: 12px;
+  margin: 0;
+  padding: 0;
+  transition: color 300ms 0s ease-in-out;
+}
+
+.projects p:hover {
+  color: #63a1f8;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
